@@ -37,6 +37,7 @@ The shared rules every file enforces:
 | [haskell.md](haskell.md) | Haskell |
 | [elixir.md](elixir.md) | Elixir |
 | [lua.md](lua.md) | Lua |
+| [ocaml.md](ocaml.md) | OCaml |
 | [tcl.md](tcl.md) | Tcl |
 | [bash.md](bash.md) | Bash |
 | [julia.md](julia.md) | Julia |
