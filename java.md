@@ -2,6 +2,7 @@
 
 Drop this file in a project (e.g. `STYLE.md` or `doc/style.md`) and tell your LLM to follow it.
 This ports a language-agnostic style to Java's idioms (Java 21+).
+**Target language version:** Java 25 (LTS) — most recent stable at time of writing.
 
 ## 1. Documentation
 

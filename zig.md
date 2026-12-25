@@ -2,6 +2,7 @@
 
 Drop this file in a project (e.g. `STYLE.md` or `doc/style.md`) and tell your LLM to follow it.
 This ports a language-agnostic style to Zig's idioms (0.13+/0.14+).
+**Target language version:** Zig 0.15 — most recent stable at time of writing.
 
 ## 1. Documentation
 

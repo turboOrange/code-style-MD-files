@@ -2,6 +2,7 @@
 
 Drop this file in a project (e.g. `STYLE.md` or `doc/style.md`) and tell your LLM to follow it.
 This ports a language-agnostic style to Ruby's idioms.
+**Target language version:** Ruby 3.4 — most recent stable at time of writing.
 
 ## 1. Documentation
 

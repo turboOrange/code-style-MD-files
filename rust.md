@@ -2,6 +2,7 @@
 
 Drop this file in a project (e.g. `STYLE.md` or `doc/style.md`) and tell your LLM to follow it.
 This ports a language-agnostic style to Rust's idioms.
+**Target language version:** Rust 1.90 (2024 edition) — most recent stable at time of writing.
 
 ## 1. Documentation
 

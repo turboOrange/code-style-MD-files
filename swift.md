@@ -2,6 +2,7 @@
 
 Drop this file in a project (e.g. `STYLE.md` or `doc/style.md`) and tell your LLM to follow it.
 This ports a language-agnostic style to Swift's idioms.
+**Target language version:** Swift 6.2 — most recent stable at time of writing.
 
 ## 1. Documentation
 

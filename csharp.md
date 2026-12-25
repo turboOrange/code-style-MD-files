@@ -2,6 +2,7 @@
 
 Drop this file in a project (e.g. `STYLE.md` or `doc/style.md`) and tell your LLM to follow it.
 This ports a language-agnostic style to C#'s idioms (.NET 8+).
+**Target language version:** C# 14 (.NET 10) — most recent stable at time of writing.
 
 ## 1. Documentation
 

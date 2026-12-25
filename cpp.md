@@ -2,6 +2,7 @@
 
 Drop this file in a project (e.g. `STYLE.md` or `doc/style.md`) and tell your LLM to follow it.
 This ports a language-agnostic style to modern C++ (C++20/23) idioms.
+**Target language version:** C++23 — most recent stable at time of writing.
 
 ## 1. Documentation
 

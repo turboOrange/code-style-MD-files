@@ -2,6 +2,7 @@
 
 Drop this file in a project (e.g. `STYLE.md` or `doc/style.md`) and tell your LLM to follow it.
 This ports a language-agnostic style to Tcl's idioms (Tcl 8.6+, works on 9.0).
+**Target language version:** Tcl 9.0 — most recent stable at time of writing.
 
 ## 1. Documentation
 

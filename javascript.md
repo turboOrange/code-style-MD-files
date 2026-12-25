@@ -2,6 +2,7 @@
 
 Drop this file in a project (e.g. `STYLE.md` or `doc/style.md`) and tell your LLM to follow it.
 This ports a language-agnostic style to JavaScript's idioms (ES2022+, JSDoc for types, `"use strict"` via ESM).
+**Target language version:** ECMAScript 2026 (ES2026) — most recent stable at time of writing.
 
 ## 1. Documentation
 

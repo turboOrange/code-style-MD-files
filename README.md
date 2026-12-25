@@ -4,7 +4,7 @@ A collection of MD files for different languages that makes LLMs able to have a 
 
 ## How to use
 
-Pick the file matching your project's language, drop it into the project (e.g. as `STYLE.md` or in `doc/style.md`), and tell your LLM to follow it. Each file ports the same language-agnostic style to that language's own abstractions, with examples.
+Pick the file matching your project's language, drop it into the project (e.g. as `STYLE.md` or in `doc/style.md`), and tell your LLM to follow it. Each file ports the same language-agnostic style to that language's own abstractions, with examples. Every file states the most recent stable language version it targets in a `**Target language version:**` line near the top.
 
 The shared rules every file enforces:
 

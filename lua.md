@@ -2,6 +2,7 @@
 
 Drop this file in a project (e.g. `STYLE.md` or `doc/style.md`) and tell your LLM to follow it.
 This ports a language-agnostic style to Lua's idioms (Lua 5.1+ / LuaJIT / Neovim, works on 5.4 too).
+**Target language version:** Lua 5.4 — most recent stable at time of writing.
 
 ## 1. Documentation
 
